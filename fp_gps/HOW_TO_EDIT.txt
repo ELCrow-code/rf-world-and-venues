@@ -1,0 +1,30 @@
+fp_gps — player /gps waypoint command
+=====================================
+
+This resource lets any player set a GPS waypoint on the map. It never
+teleports anyone. Admin /tp and /tpm are separate and stay admin-only.
+
+How players use it
+------------------
+  /gps                  list the named places (sent to chat)
+  /gps 308.19 -595.35   set a waypoint at those coordinates
+  /gps 308.19, -595.35, 43.29
+                        commas and a Z value are fine; Z is ignored
+  /gps pillbox          set a waypoint at a named place
+  /gps clear            remove the current waypoint
+
+Adding or changing a place
+--------------------------
+1. Open config.lua.
+2. Add or edit a row in Config.Places:
+     { name = 'pillbox', aliases = { 'hospital' }, label = 'Pillbox Hospital', x = 308.19, y = -595.35 },
+   name is what the player types. aliases are optional extra spellings.
+   label is what appears in the on-screen message.
+3. Save the file. An admin should run in the server console:
+     refresh
+     ensure fp_gps
+   A full server restart also applies the change.
+
+The player guide ("The Nest.txt") has a ready-to-type /gps line for
+each important location. If you add a place here, you may also want
+to add it to the guide.
