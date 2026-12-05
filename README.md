@@ -15,7 +15,7 @@ Part of the Rank & File ("The Nest") FiveM server, built on Qbox. Lua 5.4 resour
 | `fp_housing` | Placeable crafting benches and storage boxes inside homes. Owner and keyholders only. | - | `ox_inventory`, `ox_lib`, `qbx_core`, `qbx_properties` |
 | `nest_huntshop` | Hunting Supplies shop for xrb-hunting | - | `ox_inventory`, `ox_lib`, `ox_target` |
 | `fp_skatetricks` | Skateboard trick and points layer for jim-boarding | `/fp_skatetrick_grab`, `/fp_skatetrick_grind`, `/fp_skatetrick_heelflip`, `/fp_skatetrick_kickflip`, `/fp_skatetrick_spin360` | `jim-boarding` |
-| `fp_visuals` | Server-wide lighting: brighter night city lights, longer light draw distance, brighter emergency lights (n_brighterlight values merged in) | `/visuals` | - |
+| `fp_visuals` | Server-wide lighting: brighter night city lights, longer light draw distance, brighter emergency lights. Bring your own `visualsettings.dat` (not included). | `/visuals` | - |
 
 ## Install
 
